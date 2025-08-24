@@ -1,0 +1,2 @@
+Hello from my text file!
+This is for the python test.
